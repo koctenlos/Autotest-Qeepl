@@ -42,25 +42,5 @@ test("Проверка, что кнопка перехода к оплате а�
 
  });
 
-/** 
-    const firstnameInput=page.locator('#firstName');
-    await expect(firstnameInput).toBeVisible();
-    await firstnameInput.fill('Ivan');
-
-    const lastnameInput=page.locator('#lastName');
-    await expect(lastnameInput).toBeVisible();
-    await lastnameInput.fill('Ivanovich')
-
-    const emailInput=page.locator('#userEmail');
-    await expect(emailInput).toBeVisible();
-    await emailInput.fill('mail@mail.com')
-    await expect(emailInput).toHaveValue('mail@mail.com')
-
-    await page.locator('label[for="gender-radio-1"]').click();
-    await expect(page.locator('#gender-radio-1')).toBeChecked();
-
-    const phoneInput=page.locator
-
-*/
 
 
